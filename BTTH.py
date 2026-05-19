@@ -21,7 +21,7 @@ if body_temperature < 30 or body_temperature > 45:
     quit()
 
 examination_costs = float(input('Chi phí khám: '))
-if examination_costs > 0:
+if examination_costs < 0:
     print('Chi phí khám > 0')
     quit()
 
